@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="Home.html">
+                Event Portal
+            </a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="Home.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="Events.html">
+                            Events
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="Registration.html">
+                            Registration
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="Schedule.html">
+                            Schedule
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="Gallery.html">
+                            Gallery
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="FAQ.html">
+                            FAQ
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="container mt-5">
+
+        <h1 class="text-center mb-4">
+            Contact Us
+        </h1>
+
+        <div class="alert alert-info text-center">
+
+            For any event-related queries, contact our coordinators.
+
+        </div>
+
+        <div class="row">
+
+            <div class="col-md-7">
+
+                <div class="card shadow">
+
+                    <div class="card-body">
+
+                        <h3 class="mb-3">
+                            Send a Message
+                        </h3>
+
+                        <form>
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Name
+                                </label>
+
+                                <input type="text"
+                                    class="form-control"
+                                    required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Email
+                                </label>
+
+                                <input type="email"
+                                    class="form-control"
+                                    required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Subject
+                                </label>
+
+                                <input type="text"
+                                    class="form-control">
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Message
+                                </label>
+
+                                <textarea class="form-control"
+                                    rows="5"></textarea>
+
+                            </div>
+
+                            <button type="button"
+                                class="btn btn-success"
+                                data-bs-toggle="modal"
+                                data-bs-target="#contactModal">
+
+                                Submit
+
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-5">
+
+                <div class="card shadow">
+
+                    <div class="card-body">
+
+                        <h3>
+                            Event Coordinators
+                        </h3>
+
+                        <hr>
+
+                        <h5>
+                            Mr. Rajesh Kumar
+                        </h5>
+
+                        <p>
+                            Technical Events Coordinator
+                        </p>
+
+                        <p>
+                            Phone: +91 9876543210
+                        </p>
+
+                        <p>
+                            Email: rajesh@college.edu
+                        </p>
+
+                        <hr>
+
+                        <h5>
+                            Ms. Priya Sharma
+                        </h5>
+
+                        <p>
+                            Cultural Events Coordinator
+                        </p>
+
+                        <p>
+                            Phone: +91 9876501234
+                        </p>
+
+                        <p>
+                            Email: priya@college.edu
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="card shadow mt-4">
+
+                    <div class="card-body text-center">
+
+                     
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="modal fade"
+        id="contactModal">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title">
+                        Message Sent
+                    </h5>
+
+                    <button class="btn-close"
+                        data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    Thank you for contacting us.
+                    We will respond shortly.
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button class="btn btn-primary"
+                        data-bs-dismiss="modal">
+
+                        OK
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+
+        <p>
+            © 2026 College Event Management System
+        </p>
+
+        <p>
+            Email: events@college.edu |
+            Phone: +91 9876543210
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
